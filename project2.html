@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stride Supply | Modern Gear Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">S</span>
+        <div>
+          <p class="brand-kicker">Urban Performance</p>
+          <h1>Stride Supply</h1>
+        </div>
+      </div>
+
+      <nav class="site-nav">
+        <a href="#collections">Bo suu tap</a>
+        <a href="#products">San pham</a>
+        <a href="#experience">Trai nghiem</a>
+      </nav>
+
+      <button class="cart-button" id="cartButton" type="button" aria-label="Mo gio hang">
+        <span>Gio hang</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Modern commerce landing page</p>
+          <h2>Ban phong cach, toc do va trai nghiem mua sam cao cap.</h2>
+          <p class="hero-text">
+            Bo suu tap street-performance danh cho nhung nguoi muon mot giao dien mua hang hien dai,
+            chuyen dong mem va cam giac cao cap ngay tu cai nhin dau tien.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#products">Mua ngay</a>
+            <a class="secondary-link" href="#experience">Xem cam hung</a>
+          </div>
+
+          <div class="stats-grid">
+            <article>
+              <strong>24h</strong>
+              <span>Giao nhanh noi thanh</span>
+            </article>
+            <article>
+              <strong>4.9/5</strong>
+              <span>Danh gia khach hang</span>
+            </article>
+            <article>
+              <strong>+12K</strong>
+              <span>Don hang da giao</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card float-card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Bo suu tap thoi trang hien dai">
+            <div class="hero-card-content">
+              <p>Drop moi nhat</p>
+              <h3>Motion Layer Capsule</h3>
+            </div>
+          </div>
+          <div class="floating-note note-top">New drop 2026</div>
+          <div class="floating-note note-bottom">Free shipping 2 items+</div>
+        </div>
+      </section>
+
+      <section class="collection-strip reveal" id="collections">
+        <article>
+          <span>01</span>
+          <h3>Techwear</h3>
+          <p>Ket hop chat lieu nhe, chong nuoc va phom dang toi gian.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Active Street</h3>
+          <p>Thoi trang danh cho di chuyen, lam viec va tap luyen moi ngay.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Night Shift</h3>
+          <p>Bang mau tram, chat lieu sau va diem nhan phan quang hien dai.</p>
+        </article>
+      </section>
+
+      <section class="products-section reveal" id="products">
+        <div class="section-heading">
+          <p class="eyebrow">Featured products</p>
+          <h2>San pham noi bat</h2>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="experience reveal" id="experience">
+        <div class="experience-copy">
+          <p class="eyebrow">Brand experience</p>
+          <h2>Theme mang huong hien dai, tach lop va chuyen dong co chu dich.</h2>
+          <p>
+            Nen gradient da tang, bo cuc rong rai, animation khi xuat hien va gio hang dang drawer
+            giup trang web trong cao cap hon mot landing page ban hang thong thuong.
+          </p>
+        </div>
+
+        <div class="experience-panels">
+          <article>
+            <h3>Visual co chieu sau</h3>
+            <p>Su dung glass panel, bong do mem va card hinh anh lon cho tung san pham.</p>
+          </article>
+          <article>
+            <h3>Micro interaction</h3>
+            <p>Hover, reveal on scroll va drawer cart tao cam giac song dong.</p>
+          </article>
+          <article>
+            <h3>Tap trung chuyen doi</h3>
+            <p>Nut mua hang ro rang, tong gia tu dong va thao tac tang giam nhanh.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Shopping cart</p>
+        <h2>Gio hang cua ban</h2>
+      </div>
+      <button class="icon-button" id="closeCart" type="button" aria-label="Dong gio hang">x</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Chua co san pham nao trong gio hang.</p>
+    </div>
+
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>Tam tinh</span>
+        <strong id="cartSubtotal">0 VND</strong>
+      </div>
+      <div class="summary-row">
+        <span>Van chuyen</span>
+        <strong>Free</strong>
+      </div>
+      <button class="checkout-button" type="button">Thanh toan</button>
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
